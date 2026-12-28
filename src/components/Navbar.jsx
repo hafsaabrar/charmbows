@@ -6,7 +6,6 @@ function Navbar({ theme, toggleTheme }) {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const location = useLocation();
 
-  // Route change hotay hi mobile menu aur dropdown band kar dein
   useEffect(() => {
     setIsMenuOpen(false);
     setIsDropdownOpen(false);
